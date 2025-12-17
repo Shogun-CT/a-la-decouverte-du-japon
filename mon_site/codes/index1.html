@@ -1,0 +1,47 @@
+<!-- codes/index.html -->
+<!--
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Codes</title>
+<style>
+body{margin:0;background:#0d0d0f;color:#f0e6d2;font-family:Segoe UI;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:20px;padding:20px;}
+.card{border:1px solid #5a1a1a;border-radius:8px;cursor:pointer;overflow:hidden;}
+.card img{width:100%;height:100%;object-fit:cover;}
+#viewer{
+      display:none;
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background: radial-gradient(circle, rgba(30,30,30,0.95), black);
+      justify-content:center;
+      align-items:center;
+      animation: inkFade 0.6s ease;
+    }
+#viewer img{
+      max-width:90%;
+      max-height:90%;
+      border:12px solid rgba(60,40,20,0.8);
+      border-radius:8px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.9);
+      animation: parchmentUnroll 0.8s ease;
+    }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="card" onclick="openImg('image1.jpg')"><img src="image1_thumb.jpg"></div>
+</div>
+<div id="viewer" onclick="this.style.display='none'">
+  <img id="fullImg">
+</div>
+<script>
+function openImg(src){document.getElementById('viewer').style.display='flex';document.getElementById('fullImg').src=src;}
+</script>
+</body>
+</html>
+-->
